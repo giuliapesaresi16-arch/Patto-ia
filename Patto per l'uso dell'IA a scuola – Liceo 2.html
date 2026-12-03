@@ -1,0 +1,192 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patto per l'uso dell'IA a scuola – Liceo</title>
+<style>
+  :root { --blu:#1f3a5f; --verde:#2e8b57; --giallo:#f4b942; --grigio:#f5f6f8; --testo:#222; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--testo); background:#fff; line-height:1.6; }
+  header { background:var(--blu); color:#fff; padding:1rem 2rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; position:sticky; top:0; z-index:10; }
+  header .logo { font-weight:700; font-size:1.1rem; }
+  nav a { color:#fff; text-decoration:none; margin-left:1.2rem; font-size:.95rem; }
+  nav a:hover { text-decoration:underline; }
+  section { padding:3.5rem 2rem; max-width:1000px; margin:0 auto; }
+  h1 { font-size:2.4rem; color:var(--blu); margin:.2rem 0 1rem; }
+  h2 { color:var(--blu); font-size:1.8rem; border-bottom:3px solid var(--giallo); display:inline-block; padding-bottom:.2rem; }
+  h3 { color:var(--verde); }
+  .hero { background:linear-gradient(135deg,var(--blu),var(--verde)); color:#fff; max-width:none; text-align:center; padding:5rem 2rem; }
+  .hero h1 { color:#fff; }
+  .hero p { font-size:1.2rem; max-width:680px; margin:0 auto 2rem; }
+  .btn { display:inline-block; background:var(--giallo); color:var(--blu); padding:.8rem 1.6rem; border-radius:6px; text-decoration:none; font-weight:700; margin:.3rem; }
+  .btn.alt { background:transparent; color:#fff; border:2px solid #fff; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.2rem; margin-top:1.5rem; }
+  .card { background:var(--grigio); border-radius:10px; padding:1.3rem; border-left:5px solid var(--verde); }
+  .card .num { font-size:1.6rem; font-weight:700; color:var(--verde); }
+  .steps { counter-reset:s; list-style:none; padding:0; }
+  .steps li { counter-increment:s; background:var(--grigio); margin:.6rem 0; padding:.9rem 1rem .9rem 3.5rem; border-radius:8px; position:relative; }
+  .steps li::before { content:counter(s); position:absolute; left:1rem; top:.8rem; background:var(--blu); color:#fff; width:1.8rem; height:1.8rem; border-radius:50%; text-align:center; line-height:1.8rem; font-weight:700; }
+  .articoli { counter-reset:a; }
+  .articoli h4 { margin:1.2rem 0 .3rem; color:var(--blu); }
+  .articoli h4::before { counter-increment:a; content:"Art. " counter(a) " – "; color:var(--verde); }
+  .emoji-reg { font-size:2rem; letter-spacing:.6rem; background:var(--grigio); padding:1rem; border-radius:10px; text-align:center; }
+  table { width:100%; border-collapse:collapse; margin-top:1rem; }
+  th, td { text-align:left; padding:.6rem; border-bottom:1px solid #ddd; font-size:.95rem; }
+  th { background:var(--blu); color:#fff; }
+  .forum-box { background:var(--grigio); border-radius:10px; padding:1.2rem; margin:1rem 0; }
+  .forum-box textarea, .forum-box input, form input, form textarea, form select { width:100%; padding:.6rem; margin:.3rem 0 .8rem; border:1px solid #bbb; border-radius:6px; font:inherit; }
+  .voto { display:flex; gap:.5rem; flex-wrap:wrap; }
+  .voto label { background:#fff; border:1px solid #bbb; padding:.4rem .8rem; border-radius:20px; cursor:pointer; }
+  .diario li { margin:.5rem 0; }
+  .linkedin { background:#0a66c2; color:#fff; border-radius:10px; padding:1.5rem; }
+  .linkedin a { color:var(--giallo); }
+  footer { background:var(--blu); color:#fff; text-align:center; padding:1.5rem; font-size:.9rem; margin-top:3rem; }
+  .tag { display:inline-block; background:var(--giallo); color:var(--blu); padding:.15rem .6rem; border-radius:12px; font-size:.8rem; font-weight:700; }
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="logo">Liceo · Patto IA</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#patto">Il Patto</a>
+    <a href="#processo">Processo</a>
+    <a href="#forum">Forum</a>
+    <a href="#dirigenti">Per dirigenti</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Regole sull'IA scritte da tutti</h1>
+  <p>Un patto scolastico per usare l'intelligenza artificiale con regole condivise, partecipazione e trasparenza. Lo scrivono 3 docenti e 4 studenti, con la comunità.</p>
+  <a class="btn" href="#patto">Leggi il patto</a>
+  <a class="btn alt" href="#forum">Partecipa al forum</a>
+</div>
+
+<section>
+  <h2>Perché un patto</h2>
+  <p>L'IA entra ogni giorno nello studio, nell'insegnamento e nella vita della scuola. Serve un accordo chiaro su cosa è permesso, cosa no, e come si dichiara l'uso degli strumenti. Il patto nasce dal basso: ogni componente della community può leggere, votare e proporre modifiche.</p>
+  <div class="grid">
+    <div class="card"><div class="num">01</div><strong>Regole condivise</strong><p>Scritte insieme a studenti, docenti e famiglie.</p></div>
+    <div class="card"><div class="num">02</div><strong>Partecipazione</strong><p>Consultazione online con voto e forum dedicato.</p></div>
+    <div class="card"><div class="num">03</div><strong>Trasparenza</strong><p>Registro pubblico degli strumenti adottati e diario del processo.</p></div>
+  </div>
+</section>
+
+<section id="patto">
+  <h2>Il Patto</h2>
+  <h3>Obiettivi del percorso</h3>
+  <ol class="steps">
+    <li><strong>Consultazione online con voto:</strong> ogni proposta viene votata dalla comunità.</li>
+    <li><strong>Bozza generata con IA a partire dal Manifesto:</strong> il testo nasce dai valori condivisi e viene riletto dal gruppo di scrittura.</li>
+    <li><strong>Registro degli strumenti adottati:</strong> elenco pubblico di ogni strumento IA usato a scuola, con finalità e dati trattati.</li>
+    <li><strong>Regolamento in infografica e video:</strong> sintesi visiva e audiovisiva accessibile a tutti.</li>
+  </ol>
+
+  <h3>Manifesto (principi)</h3>
+  <ul>
+    <li>L'IA supporta l'apprendimento, non lo sostituisce.</li>
+    <li>Ogni uso dichiarato è un uso legittimo; ogni uso nascosto è un problema.</li>
+    <li>La responsabilità del lavoro finale resta sempre della persona che lo firma.</li>
+    <li>Dati personali protetti, minimizzati e mai usati per profilare studenti.</li>
+  </ul>
+
+  <h3>Bozza di regolamento (in fase di consultazione)</h3>
+  <div class="articoli">
+    <h4>Uso dichiarato</h4>
+    <p>Ogni consegna o contributo di studenti, docenti e ospiti indica se e come è stata usata l'IA, rispettando le indicazioni del singolo docente.</p>
+    <h4>Verifica e valutazione</h4>
+    <p>I docenti valutano processo e comprensione, non solo il prodotto finale.</p>
+    <h4>Strumenti approvati</h4>
+    <p>Possono essere usati solo gli strumenti presenti nel registro pubblico, dopo verifica di privacy.</p>
+    <h4>Dati e privacy</h4>
+    <p>È vietato inserire dati personali di studenti o docenti in strumenti non autorizzati.</p>
+    <h4>Equità di accesso</h4>
+    <p>La scuola garantisce pari opportunità di accesso agli strumenti scelti.</p>
+    <h4>Revisione</h4>
+    <p>Il patto viene rivisto ogni anno con nuova consultazione.</p>
+  </div>
+
+  <h3>Il regolamento in dieci emoji</h3>
+  <div class="emoji-reg">📖 🗣️ 🔍 🤝 🔒 📋 ⚖️ 🌱 🎯 🔄</div>
+  <p><small>Legenda: 📖 studio · 🗣️ dichiarare · 🔍 verificare · 🤝 rispetto · 🔒 privacy · 📋 registro · ⚖️ equità · 🌱 crescita · 🎯 obiettivo · 🔄 revisione</small></p>
+
+  <h3>Infografica e video</h3>
+  <p>Infografica del regolamento e video di 2 minuti in preparazione, con sottotitoli. <span class="tag">In arrivo</span></p>
+
+  <h3>Consultazione online con voto</h3>
+  <form onsubmit="event.preventDefault(); document.getElementById('esito').innerText='Voto registrato. Grazie!';">
+    <p>Quanto sei d'accordo con la bozza?</p>
+    <div class="voto">
+      <label><input type="radio" name="v" required> Molto</label>
+      <label><input type="radio" name="v"> Abbastanza</label>
+      <label><input type="radio" name="v"> Poco</label>
+      <label><input type="radio" name="v"> Per niente</label>
+    </div>
+    <p><select required><option value="">Chi sei?</option><option>Studente</option><option>Docente</option><option>Genitore</option></select></p>
+    <button class="btn" type="submit" style="border:none;cursor:pointer;">Invia voto</button>
+  </form>
+  <p id="esito" style="color:var(--verde);font-weight:700;"></p>
+
+  <h3>Registro degli strumenti adottati</h3>
+  <table>
+    <tr><th>Strumento</th><th>Uso a scuola</th><th>Dati trattati</th><th>Stato</th></tr>
+    <tr><td>Assistente di scrittura (esempio)</td><td>Revisione di bozze</td><td>Testi senza dati personali</td><td>Approvato</td></tr>
+    <tr><td>Generatore di quiz (esempio)</td><td>Esercitazione docenti</td><td>Nessuno</td><td>In verifica</td></tr>
+  </table>
+</section>
+
+<section id="processo">
+  <h2>Diario del processo</h2>
+  <ul class="diario">
+    <li><strong>Settimana 1:</strong> il gruppo di 3 docenti e 4 studenti definisce il Manifesto.</li>
+    <li><strong>Settimana 2:</strong> generazione della bozza con IA a partire dal Manifesto, revisione manuale.</li>
+    <li><strong>Settimana 3:</strong> apertura della consultazione online e del forum.</li>
+    <li><strong>Settimana 4:</strong> analisi dei voti e delle proposte, aggiornamento della bozza.</li>
+    <li><strong>Settimana 5:</strong> pubblicazione del regolamento finale, infografica e video.</li>
+  </ul>
+  <p>Ogni passaggio è pubblicato in forma sintetica per garantire trasparenza.</p>
+</section>
+
+<section id="forum">
+  <h2>Forum di partecipazione</h2>
+  <p>Uno spazio separato per studenti, genitori e docenti. Le proposte vengono moderate e raccolte nel diario.</p>
+  <div class="grid">
+    <div class="forum-box"><h3>Studenti</h3><p>Proposte su uso, verifiche e didattica.</p><textarea rows="3" placeholder="La tua proposta..."></textarea><button class="btn" style="border:none;cursor:pointer;">Pubblica</button></div>
+    <div class="forum-box"><h3>Genitori</h3><p>Domande su privacy e tutela dei minori.</p><textarea rows="3" placeholder="La tua domanda..."></textarea><button class="btn" style="border:none;cursor:pointer;">Pubblica</button></div>
+    <div class="forum-box"><h3>Docenti</h3><p>Esperienze e criteri di valutazione.</p><textarea rows="3" placeholder="Il tuo contributo..."></textarea><button class="btn" style="border:none;cursor:pointer;">Pubblica</button></div>
+  </div>
+</section>
+
+<section id="dirigenti">
+  <h2>Per dirigenti scolastici</h2>
+  <p>Il modello è replicabile: un patto scritto da tutta la comunità, con processo documentato e registro trasparente. Richiedi la documentazione per la tua scuola.</p>
+  <div class="linkedin">
+    <strong>Post LinkedIn (bozza)</strong>
+    <p>«Regole sull'IA scritte da tutti». Al Liceo abbiamo coinvolto 3 docenti e 4 studenti, una consultazione online con voto, un registro pubblico degli strumenti e un regolamento in infografica e video. Ecco il diario del processo: <a href="#processo">leggi qui</a>.</p>
+    <p><em>Indicatore di successo: numero di scuole che chiedono il modello.</em></p>
+  </div>
+</section>
+
+<section id="contatti">
+  <h2>Contatti</h2>
+  <form onsubmit="event.preventDefault(); document.getElementById('esito2').innerText='Messaggio inviato. Grazie!';">
+    <input type="text" placeholder="Nome" required>
+    <input type="email" placeholder="Email" required>
+    <select required><option value="">Sei...</option><option>Dirigente</option><option>Docente</option><option>Studente</option><option>Genitore</option><option>Altro</option></select>
+    <textarea rows="4" placeholder="Messaggio"></textarea>
+    <button class="btn" type="submit" style="border:none;cursor:pointer;">Invia</button>
+  </form>
+  <p id="esito2" style="color:var(--verde);font-weight:700;"></p>
+  <p>Email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="186b7d7f6a7d6c7d6a71795874717b7d77367d60797568747d">[email&#160;protected]</a> · Tel: 000 0000000</p>
+</section>
+
+<footer>© Liceo · Patto per l'uso dell'IA · Regole scritte da tutti</footer>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>
+
+</body></html>
